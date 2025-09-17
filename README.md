@@ -1,1 +1,1 @@
-https://spark-learn-go.lovable.app/# STEM-Learning-Platform
+https://spark-learn.app/# STEM-Learning-Platform
